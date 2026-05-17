@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SKATE </h1>
+        <nav class="navegacion">
+            <a href="#leyendas">Leyendas</a>
+            <a href="#trucos">Trucos</a>
+            <a href="#spots">Spots CABA</a>
+            <a href="#ubicacion">Ubicacion</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INTRO -->
+        <section class="intro">
+            <img src="img/skatepark-villa-luro.jpg" alt="skatepark villa luro" class="banner">
+            <div class="intro-texto">
+                <h2>Bienvenidos</h2>
+                <p>
+                    <span>El skate es mucho mas que un deporte.</span>
+                    Es una cultura, una forma de ver la ciudad y de relacionarse con el espacio urbano.
+                    <span class="resaltado">Buenos Aires tiene algunos de los mejores spots de Sudamerica.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- LEYENDAS -->
+        <section id="leyendas">
+            <h2>Leyendas del Skate</h2>
+            <div class="contenedorProducto">
+
+                <div class="Producto">
+                    <img src="img/tony.jpg" alt="tony hawk">
+                    <h3>Tony Hawk</h3>
+                    <p>El skater mas famoso del mundo. En 1999 fue el primero en completar un 900 en competencia.</p>
+                    <button class="botonVer" onclick="mostrarInfo('tony')">Ver mas</button>
+                    <div class="extra" id="tony">
+                        Nacio en 1968 en California. Fue profesional a los 14 anos. Gano 73 campeonatos antes de retirarse. Su videojuego Tony Hawk's Pro Skater (1999) cambio la cultura popular para siempre.
+                    </div>
+                </div>
+
+                <div class="Producto">
+                    <img src="img/yuto.jpg" alt="yuto horigome">
+                    <h3>Yuto Horigome</h3>
+                    <p>Campeon olimpico en Tokio 2020 y Paris 2024. El mejor skater de street del mundo hoy en dia.</p>
+                    <button class="botonVer" onclick="mostrarInfo('yuto')">Ver mas</button>
+                    <div class="extra" id="yuto">
+                        Nacio en Tokio en 1999. Se mudo a Los Angeles a los 17 anos para competir. Combina trucos tecnicos con una fluidez unica. Dos oros olimpicos consecutivos lo hacen historia viva del skate.
+                    </div>
+                </div>
+
+                <div class="Producto">
+                    <img src="img/rodney.jpg" alt="rodney mullen">
+                    <h3>Rodney Mullen</h3>
+                    <p>El padre del street skate moderno. Invento el kickflip, el heelflip y docenas de trucos mas.</p>
+                    <button class="botonVer" onclick="mostrarInfo('rodney')">Ver mas</button>
+                    <div class="extra" id="rodney">
+                        Nacio en 1966 en Florida. Empezo a skatar a los 10 anos. Invento mas de 30 trucos fundamentales del skate moderno. Sin el, el street skating no existiria tal como lo conocemos hoy.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TRUCOS -->
+        <section id="trucos">
+            <h2>Trucos Basicos</h2>
+            <div class="contenedorProducto">
+
+                <div class="Producto">
+                    <img src="img/ollie.jpg" alt="ollie">
+                    <h3>Ollie</h3>
+                    <p>El truco mas basico e importante del skate. La base de casi todo lo demas.</p>
+                    <button class="botonVer" onclick="mostrarInfo('ollie')">Ver mas</button>
+                    <a class="botonAprender" href="https://www.youtube.com/results?search_query=aprender+ollie+skateboard" target="_blank">Aprender</a>
+                    <div class="extra" id="ollie">
+                        Consiste en golpear el tail contra el suelo y deslizar el pie delantero hacia arriba para nivelar la tabla en el aire. Es el primer truco que aprende cualquier skater.
+                    </div>
+                </div>
+
+                <div class="Producto">
+                    <img src="img/kickflip.jpg" alt="kickflip">
+                    <h3>Kickflip</h3>
+                    <p>Un ollie donde la tabla gira 360 grados sobre su eje longitudinal.</p>
+                    <button class="botonVer" onclick="mostrarInfo('kickflip')">Ver mas</button>
+                    <a class="botonAprender" href="https://www.youtube.com/results?search_query=aprender+kickflip+skateboard" target="_blank">Aprender</a>
+                    <div class="extra" id="kickflip">
+                        Se ejecuta haciendo un ollie y pateando el canto de la tabla con el pie delantero hacia afuera. La tabla gira bajo los pies y hay que atraparla al caer. Requiere mucha practica.
+                    </div>
+                </div>
+
+                <div class="Producto">
+                    <img src="img/hellflip.jpg" alt="heelflip">
+                    <h3>Heelflip</h3>
+                    <p>Similar al kickflip pero la tabla gira en sentido contrario con el talon.</p>
+                    <button class="botonVer" onclick="mostrarInfo('heelflip')">Ver mas</button>
+                    <a class="botonAprender" href="https://www.youtube.com/results?search_query=aprender+heelflip+skateboard" target="_blank">Aprender</a>
+                    <div class="extra" id="heelflip">
+                        Se hace con el talon del pie delantero empujando el nose hacia afuera. La tabla gira en sentido contrario al kickflip. Es un poco mas intuitivo para algunas personas.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SPOTS CABA -->
+        <section id="spots">
+            <h2>Spots en Buenos Aires</h2>
+            <div class="contenedorProducto">
+
+                <div class="Producto">
+                    <img src="img/skatepark-villa-luro.jpg" alt="villa luro">
+                    <h3>Villa Luro</h3>
+                    <p>Bajo el viaducto del Ferrocarril Sarmiento. Uno de los mas grandes de CABA.</p>
+                    <button class="botonVer" onclick="mostrarInfo('villaluro')">Ver mas</button>
+                    <div class="extra" id="villaluro">
+                        Tiene rampas, rails, escalones y bowls de cemento. Es ideal para skaters de nivel intermedio y avanzado. Entrada libre y gratuita, abierto todos los dias.
+                    </div>
+                </div>
+
+                <div class="Producto">
+                    <img src="img/Entre-facultades.png" alt="recoleta skatepark">
+                    <h3>Cerca de recoleta</h3>
+                    <p>........</p>
+                    <button class="botonVer" onclick="mostrarInfo('recoleta')">Ver mas</button>
+                    <div class="extra" id="recoleta">
+                        Rampas suaves y ambiente tranquilo, rodeado de verde. Muy concurrido los fines de semana. Perfecto para empezar o para una sesion relajada en el centro de la ciudad.
+                    </div>
+                </div>
+
+                <div class="Producto">
+                    <img src="img/mataderos.jpg" alt="mataderos skatepark">
+                    <h3>Mataderos</h3>
+                    <p>Barrio de Mataderos, con comunidad muy activa y rampas de gran tamano.</p>
+                    <button class="botonVer" onclick="mostrarInfo('mataderos')">Ver mas</button>
+                    <div class="extra" id="mataderos">
+                        Punto de encuentro de skaters de la zona sur y oeste. Tiene rampas grandes aptas para nivel avanzado. Ambiente muy barrial y autentico, con sesiones organizadas los sabados.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- UBICACION -->
+        <section id="ubicacion">
+            <h2>Ubicacion de los Spots</h2>
+
+            <div class="contenedorUbicacion">
+                <div class="divInfoUbicacion">
+                    <h3>Villa Luro</h3>
+                    <p>
+                        <span>Bajo el Viaducto del Ferrocarril Sarmiento.</span>
+                        <span class="resaltado">Acceso libre, abierto los 365 dias del ano.</span>
+                    </p>
+                </div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.0!2d-58.4956259!3d-34.6366816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc9babb909d09%3A0x439455a491e59e70!2sSkatepark%20-%20Villa%20Luro!5e0!3m2!1ses-419!2sar!4v1"
+                    width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="contenedorUbicacion">
+                <div class="divInfoUbicacion">
+                    <h3>Cerca de recoleta</h3>
+                    <p>
+                        <span>Entre facultades.</span>
+                        <span class="resaltado">Libre y gratuito, ideal para todas las edades.</span>
+                    </p>
+                </div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.0!2d-58.3990547!3d-34.5993985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca9466221003%3A0x8c45ac32fe57040d!2sParque%20de%20skate-Facultades!5e0!3m2!1ses-419!2sar!4v1"
+                    width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="contenedorUbicacion">
+                <div class="divInfoUbicacion">
+                    <h3>Mataderos</h3>
+                    <p>
+                        <span>Barrio de Mataderos, zona sur de CABA.</span>
+                        <span class="resaltado">Comunidad activa con sesiones los sabados.</span>
+                    </p>
+                </div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.0!2d-58.5016146!3d-34.6599291!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc9048d434b1f%3A0x6abd69959647c23d!2sParque%20de%20skate-Mataderos!5e0!3m2!1ses-419!2sar!4v1"
+                    width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desarrollado por Dylan &mdash; Skate  &copy; 2026</p>
+    </footer>
+
+    <script> 
+        function mostrarInfo(id) {
+            var div = document.getElementById(id);
+            if (div.style.display === 'block') {
+                div.style.display = 'none';
+            } else {
+                div.style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>
